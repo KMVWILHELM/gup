@@ -1,0 +1,12 @@
+{
+  "what": "Eight instruments, eight or nine variations each, every one with its own animated picture. HOME bends it all like tape. POCKET is eight tiny machines, a fan's nod to Teenage Engineering's Pocket Operators (not affiliated). Loop recorder, sequencer, arpeggiator. Built on h1 by Jake Handy.",
+  "displayname": "GUP",
+  "author": "KMVWILHELM",
+  "kinds": [
+    "synth",
+    "groove"
+  ],
+  "image": "docs/img/hub-card.webp",
+  "color": "#FFE9CC",
+  "sounds": "CC0: Karoryfer Samples, Versilian VCSL and VSCO 2 CE, sfzinstruments and Discord SFZ GM Bank, credited in docs/SAMPLES.md"
+}
