@@ -1,0 +1,100 @@
+diff --git a/index.html b/index.html
+--- a/index.html
++++ b/index.html
+@@ -5,17 +5,10 @@
+ <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+-<title>FM-1 Browser Simulator</title>
+-<meta name="description" content="Play any M-VAVE FM-1 firmware in the browser: drop in an .rfm1 file and it runs with its screen, sound, keys, knobs and lights. Comes with h1.">
++<title>Play GUP in your browser</title>
++<meta name="description" content="Play GUP, a free custom firmware for the M-VAVE FM-1 synth, right in your browser. Built on h1 by Jake Handy.">
+ <meta property="og:type" content="website">
+-<meta property="og:site_name" content="FM-1 Browser Simulator">
+-<meta property="og:title" content="FM-1 Browser Simulator">
+-<meta property="og:description" content="Play any M-VAVE FM-1 firmware in a browser. Nothing to install. Comes with h1.">
+-<meta property="og:url" content="https://jakehandy.github.io/fm1-browser-simulator/">
+-<meta property="og:image" content="https://jakehandy.github.io/fm1-browser-simulator/docs/img/og.png">
+-<meta property="og:image:width" content="1200">
+-<meta property="og:image:height" content="630">
+-<meta property="og:image:alt" content="The FM-1 Browser Simulator running h1: screen, sliders and keyboard">
++<meta property="og:title" content="Play GUP in your browser">
++<meta property="og:description" content="Play GUP, a free custom firmware for the M-VAVE FM-1 synth, right in your browser. Built on h1 by Jake Handy.">
++<meta property="og:url" content="https://kmvwilhelm.github.io/gup-fm1-firmware/">
++<meta property="og:image" content="https://kmvwilhelm.github.io/gup-fm1-firmware/card.jpg">
+ <meta name="twitter:card" content="summary_large_image">
+-<meta name="twitter:title" content="FM-1 Browser Simulator">
+-<meta name="twitter:description" content="Play any M-VAVE FM-1 firmware in a browser. Nothing to install. Comes with h1.">
+-<meta name="twitter:image" content="https://jakehandy.github.io/fm1-browser-simulator/docs/img/og.png">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+@@ -54,4 +47,3 @@
+       <input type="file" id="file" accept=".rfm1,.wasm,application/wasm" hidden>
+-      <input type="url" id="url" placeholder="or paste a link to an .rfm1 file" aria-label="Link to an .rfm1 file">
+-      <button class="chip" id="go" type="button">load</button>
++      <input type="url" id="url" hidden><button id="go" type="button" hidden>load</button>
+     </div>
+@@ -113,2 +105,18 @@
+ 
++  <details open>
++    <summary>Try these first</summary>
++    <div>
++      <dl class="map">
++        <dt>Pick a sound</dt><dd>SEL is the sound picker. Hold <kbd>Q</kbd> on your computer keyboard (that is SEL) and the screen lists every sound. Then click a white key: the first eight pick the instrument, and the next eight pick its variation.</dd>
++        <dt>The tape</dt><dd>HOME turns the tape on and off. Press <kbd>T</kbd> (that is HOME) and two reels appear, and the four knobs become tape speed, wobble, warmth and stop time. Click PLAY and the tape slows to a stop; click it again to start it. Press <kbd>T</kbd> again to turn the tape off, or hold it for a second to put the tape back to normal.</dd>
++        <dt>On a phone</dt><dd>Hold SEL with one finger and tap a key with another. Tap HOME for the tape.</dd>
++        <dt>The sliding lead</dt><dd>Pick KEYS and turn ALGORITHM past REEDS to SLIDE. Hold a key, then press another while it is still down, and the note slides to it.</dd>
++        <dt>The lap steel</dt><dd>Pick TWANG and turn ALGORITHM past BOW to LAPSTEEL. Hold a note or a chord, then press the next one, and the bar slides there.</dd>
++        <dt>Pocket gadgets</dt><dd>Pick POCKET, the seventh white key. Hold a note and turn up KNOB 4, BEAT, and the gadget plays its own drums along with you. BITS makes the sound and the picture crunchy.</dd>
++        <dt>Surprises</dt><dd>Something is hidden in every instrument. EGGS, on the SETUP page, turns them off.</dd>
++        <dt>Record</dt><dd>Press REC, play something, then press REC again to loop it.</dd>
++      </dl>
++    </div>
++  </details>
++
+   <details open>
+@@ -118,4 +126,4 @@
+         <dt>Keys</dt><dd>Mouse, touch or the computer keyboard. Where you hit a key sets its velocity: near the front is loud, near the back is soft. <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> <kbd>G</kbd> <kbd>H</kbd> <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd> <kbd>;</kbd> <kbd>'</kbd> are the white keys from F, <kbd>W</kbd> <kbd>E</kbd> <kbd>R</kbd> <kbd>Y</kbd> <kbd>U</kbd> <kbd>O</kbd> <kbd>P</kbd> <kbd>[</kbd> the black ones.</dd>
+-        <dt>Knobs</dt><dd>The FM-1's encoders are endless and click. Switch between sliders and knobs at the top. A knob turns with a drag up or down, the wheel, or the ‹ › buttons (one click each). A slider jumps straight to a value when the firmware tells the simulator what the knob is tied to (h1 does); otherwise it turns the encoder as far as you drag and springs back. <kbd>,</kbd> <kbd>.</kbd> SELECT, <kbd>←</kbd> <kbd>→</kbd> PRESETS, <kbd>↑</kbd> <kbd>↓</kbd> ALGORITHM, <kbd>1</kbd>–<kbd>4</kbd> the four knobs (with <kbd>Shift</kbd> to turn down).</dd>
+-        <dt>Buttons</dt><dd>Labelled the way the running firmware names them. Hold one with the mouse or a finger as long as you like. To press two at once, <kbd>Shift</kbd>-click the first (dashed outline), then click the second: they go down together and come up together, as with two fingers (h1's SEQ + REC). <kbd>Shift</kbd>-click one and then turn an encoder or play a key, and it stays held until you click it again (EDIT + SELECT). <kbd>Z</kbd> <kbd>X</kbd> are OCT − and OCT +.</dd>
++        <dt>Knobs</dt><dd>The FM-1's encoders are endless and click. Switch between sliders and knobs at the top. A knob turns with a drag up or down, the wheel, or the ‹ › buttons (one click each). A slider jumps straight to a value when the firmware tells the simulator what the knob is tied to (GUP does); otherwise it turns the encoder as far as you drag and springs back. <kbd>,</kbd> <kbd>.</kbd> SELECT, <kbd>←</kbd> <kbd>→</kbd> PRESETS, <kbd>↑</kbd> <kbd>↓</kbd> ALGORITHM, <kbd>1</kbd>–<kbd>4</kbd> the four knobs (with <kbd>Shift</kbd> to turn down).</dd>
++        <dt>Buttons</dt><dd>Labelled the way the running firmware names them. Hold one with the mouse or a finger as long as you like. To press two at once, <kbd>Shift</kbd>-click the first (dashed outline), then click the second: they go down together and come up together, as with two fingers (SEQ + REC). <kbd>Shift</kbd>-click one and then turn an encoder or play a key, and it stays held until you click it again (EDIT + SELECT). <kbd>Q</kbd> holds SEL, <kbd>T</kbd> holds HOME, and <kbd>Z</kbd> <kbd>X</kbd> are OCT − and OCT +.</dd>
+         <dt>MASTER</dt><dd>The volume pot, passed to the firmware the way the device reads it.</dd>
+@@ -146,3 +154,3 @@
+ <div class="drop" id="drop">drop the .rfm1 file to run it</div>
+-<script>window.FM1_BUILTIN = [{ key: "builtin:h1", url: "firmware/h1.rfm1" }];</script>
++<script>window.FM1_BUILTIN = [{ key: "builtin:gup", url: "firmware/gup.rfm1" }];</script>
+ <script src="src/rfm1.js"></script>
+diff --git a/src/app.js b/src/app.js
+--- a/src/app.js
++++ b/src/app.js
+@@ -134,3 +134,3 @@
+       if (el.classList.contains("latched") || el.classList.contains("armed")) { unlatch(b); return; }
+-      if (e.shiftKey) { el.classList.add("armed"); return; }
++      if (e.shiftKey) { el.classList.add("armed"); if (b === 1) holdArmed(); return; }   /* SEL shows something as soon as it is held */
+       try { el.setPointerCapture(e.pointerId); } catch (x) { /* fine */ }
+@@ -414,2 +414,4 @@
+   function tap(b) { down(b); setTimeout(function () { up(b); }, 60); }
++  var heldBtn = {};
++  function liftBtn(code) { if (heldBtn[code] !== undefined) { up(heldBtn[code]); delete heldBtn[code]; } }
+   function bindComputerKeys() {
+@@ -431,2 +433,4 @@
+       switch (e.code) {
++        case "KeyQ": heldBtn.KeyQ = 1; down(1); break;      /* held for as long as the key is: SEL */
++        case "KeyT": heldBtn.KeyT = 6; down(6); break;      /* and HOME, the tape */
+         case "KeyZ": tap(12); break;
+@@ -446,5 +450,6 @@
+       var id = "k" + e.code;
++      liftBtn(e.code);
+       if (held[id] !== undefined) { keyUp(held[id]); delete held[id]; }
+     });
+-    window.addEventListener("blur", function () { Object.keys(held).forEach(function (id) { keyUp(held[id]); delete held[id]; }); });
++    window.addEventListener("blur", function () { Object.keys(heldBtn).forEach(liftBtn); Object.keys(held).forEach(function (id) { keyUp(held[id]); delete held[id]; }); });
+   }
+@@ -610,3 +615,3 @@
+     $("fwname").textContent = (m.name || i.name) + " " + (m.version || "");
+-    document.title = (m.name || i.name) + " · FM-1 Browser Simulator";
++    document.title = m.id === "gup" ? "Play GUP in your browser" : (m.name || i.name) + " · FM-1 Browser Simulator";
+     var h1 = cur.builtin && m.id === "h1", hub = "https://thefirmwarehub.com/firmware/h1/";
+@@ -614,3 +619,3 @@
+       ? "h1, a firmware for the M-VAVE FM-1, running from its own code: the same 240 × 240 pixels and 44.1 kHz sound. Put it on your FM-1 from <a href=\"" + hub + "\" target=\"_blank\" rel=\"noopener\">The Firmware Hub</a>. Load any other FM-1 firmware from the firmware button."
+-      : esc("Running " + (m.name || i.name) + " " + (m.version || "") + (m.authors ? " by " + m.authors.join(", ") : "") + " from its .rfm1 file.");
++      : m.id === "gup" ? 'A custom firmware for the M-VAVE FM-1, modified from <a href="https://github.com/jakehandy/h1" target="_blank" rel="noopener">h1 by Jake Handy</a>. Click the screen or a key to turn the sound on. Like it? <a href="https://thefirmwarehub.com/firmware/gup/" target="_blank" rel="noopener">Put GUP on your FM-1</a>.' : esc("Running " + (m.name || i.name) + " " + (m.version || "") + (m.authors ? " by " + m.authors.join(", ") : "") + " from its .rfm1 file.");
+     rows.push(["Name", m.name + " " + m.version]);
