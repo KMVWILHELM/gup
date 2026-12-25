@@ -13,7 +13,7 @@ If you like GUP, try [h1](https://github.com/jakehandy/h1) too.
 should be fun to look at. The POCKET instrument is our hat tip. Every sound, picture and name in GUP is its own or
 credited below. GUP is not made, endorsed by or connected with Teenage Engineering.
 
-> **GUP is new.** It passes its tests and runs in a browser simulator, and versions 1.0.0 and 1.1.0 have been installed on one real FM-1.
+> **GUP is new.** It passes its tests and runs in a browser simulator, and 1.1.1 has been installed on one real FM-1, over the official V15, and taken off again.
 
 <p><img src="docs/img/keys.webp" width="180" alt="KEYS"> <img src="docs/img/twang.webp" width="180" alt="TWANG"> <img src="docs/img/bars.webp" width="180" alt="BARS"> <img src="docs/img/breath.webp" width="180" alt="BREATH"> <img src="docs/img/swarm.webp" width="180" alt="SWARM"> <img src="docs/img/volt.webp" width="180" alt="VOLT"> <img src="docs/img/pocket.webp" width="180" alt="POCKET"> <img src="docs/img/kit.webp" width="180" alt="KIT"></p>
 
