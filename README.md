@@ -1,6 +1,6 @@
 # GUP: custom firmware for the M-VAVE FM-1 synth
 
-Free, open source and [installed from your browser](https://thefirmwarehub.com/firmware/gup/): eight instruments, eight or nine variations each, and an animated picture that
+**[Play it in your browser](https://kmvwilhelm.github.io/gup-fm1-firmware/)**, no FM-1 needed. Free, open source and [installed from your browser](https://thefirmwarehub.com/firmware/gup/): eight instruments, eight or nine variations each, and an animated picture that
 changes with every one of them.
 
 <p><img src="docs/img/splash.png" width="240" alt="A guppy blowing bubbles over the name GUP"></p>

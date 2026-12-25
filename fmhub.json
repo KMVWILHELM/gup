@@ -7,6 +7,7 @@
     "groove"
   ],
   "image": "docs/img/hub-card.webp",
+  "play": "https://kmvwilhelm.github.io/gup-fm1-firmware/",
   "verify": "hub-ade815ca",
   "color": "#FFE9CC",
   "sounds": "CC0: Karoryfer Samples, Versilian VCSL and VSCO 2 CE, sfzinstruments and Discord SFZ GM Bank, credited in docs/SAMPLES.md"
